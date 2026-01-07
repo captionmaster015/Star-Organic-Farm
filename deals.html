@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Deals - Star Organic Farm</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-leaf me-2"></i>STAR ORGANIC FARM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="deals.html">Deals</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Showcase</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+                <form class="d-flex nav-search-form" role="search">
+                    <button class="nav-search-btn" type="submit"><i class="fas fa-search"></i></button>
+                    <input class="nav-search-input" type="search" placeholder="Search..." aria-label="Search">
+                </form>
+                <a href="cart.html" class="nav-cart-btn position-relative">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-dark text-white text-center py-5"
+        style="background: linear-gradient(135deg, #1B4332 0%, #081c15 100%);">
+        <div class="container py-5 reveal">
+            <h1 class="display-4 fw-bold font-serif mb-3">Mega Organic Sale</h1>
+            <p class="lead mb-4">Grab these limited-time offers before they are gone!</p>
+        </div>
+    </header>
+
+    <!-- Deals Grid -->
+    <section class="section-padding reveal">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Deal 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="deals-card text-center h-100"
+                        style="background: white; border: 1px solid #eee; box-shadow: var(--shadow-soft);">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-danger p-2">50% OFF</span>
+                        </div>
+                        <a href="product-mango.html" class="text-decoration-none">
+                            <img src="images/mangopulp.jpg" class="img-fluid rounded-circle mb-4 mt-4"
+                                style="width: 150px; height: 150px; object-fit: cover;" alt="Mango Pulp">
+                            <h3 style="font-size: 1.75rem; color: var(--text-dark)">Organic Mango Pulp</h3>
+                        </a>
+                        <p class="text-muted">Pure, natural sweetness in every spoon.</p>
+                        <div class="mb-3">
+                            <span class="text-decoration-line-through text-muted me-2">$20.00</span>
+                            <span class="text-success h4 fw-bold">$10.00</span>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-primary-custom rounded-pill add-to-cart-btn" data-id="MangoPulp"
+                                data-title="Organic Mango Pulp" data-price="10.00"
+                                data-image="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80"><i
+                                    class="fas fa-cart-plus me-2"></i>Add to Cart</button>
+                            <a href="product-mango.html" class="btn btn-outline-secondary rounded-pill">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="deals-card text-center h-100"
+                        style="background: white; border: 1px solid #eee; box-shadow: var(--shadow-soft);">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-warning text-dark p-2">HOT DEAL</span>
+                        </div>
+                        <a href="product-spices.html" class="text-decoration-none">
+                            <img src="images/spices.jpg" class="img-fluid rounded-circle mb-4 mt-4"
+                                style="width: 150px; height: 150px; object-fit: cover;" alt="Spices">
+                            <h3 style="font-size: 1.75rem; color: var(--text-dark)">Premium Spices Kit</h3>
+                        </a>
+                        <p class="text-muted">A complete set of aromatic organic spices.</p>
+                        <div class="mb-3">
+                            <span class="text-decoration-line-through text-muted me-2">$45.00</span>
+                            <span class="text-success h4 fw-bold">$35.00</span>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-primary-custom rounded-pill add-to-cart-btn" data-id="Spices"
+                                data-title="Premium Spices Kit" data-price="35.00"
+                                data-image="https://images.unsplash.com/photo-1542849187-5ec6ea5e6a43?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80"><i
+                                    class="fas fa-cart-plus me-2"></i>Add to Cart</button>
+                            <a href="product-spices.html" class="btn btn-outline-secondary rounded-pill">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="deals-card text-center h-100"
+                        style="background: white; border: 1px solid #eee; box-shadow: var(--shadow-soft);">
+                        <div class="position-absolute top-0 start-0 m-3">
+                            <span class="badge bg-success p-2">NEW ARRIVAL</span>
+                        </div>
+                        <a href="product-rice.html" class="text-decoration-none">
+                            <img src="images/rice.jpg" class="img-fluid rounded-circle mb-4 mt-4"
+                                style="width: 150px; height: 150px; object-fit: cover;" alt="Basmati">
+                            <h3 style="font-size: 1.75rem; color: var(--text-dark)">Aged Basmati Rice</h3>
+                        </a>
+                        <p class="text-muted">Long grain, aromatic, and perfectly aged.</p>
+                        <div class="mb-3">
+                            <span class="text-decoration-line-through text-muted me-2">$30.00</span>
+                            <span class="text-success h4 fw-bold">$25.00</span>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-primary-custom rounded-pill add-to-cart-btn" data-id="Rice"
+                                data-title="Aged Basmati Rice" data-price="25.00"
+                                data-image="https://images.unsplash.com/photo-1515543904379-3d757afe72e3?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80"><i
+                                    class="fas fa-cart-plus me-2"></i>Add to Cart</button>
+                            <a href="product-rice.html" class="btn btn-outline-secondary rounded-pill">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>About Star Organic Farm</h5>
+                    <p class="small">We are dedicated to bringing you the finest organic products from around the world.
+                        Trusted since 1988.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="deals.html">Deals</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <p class="small">
+                        <i class="fas fa-map-marker-alt me-2"></i> 123 Green Valley, Organic City<br>
+                        <i class="fas fa-phone me-2"></i> +1 234 567 890<br>
+                        <i class="fas fa-envelope me-2"></i> info@starorganicfarm.com
+                    </p>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center small">
+                <p class="mb-0">&copy; 2023 Star Organic Farm. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Widgets -->
+    <div class="floating-container">
+        <button class="btn-float scroll-top" id="scrollTopBtn"><i class="fas fa-arrow-up"></i></button>
+        <button class="btn-float chat-bot-icon" id="chatBtn"><i class="fas fa-comment-dots"></i></button>
+    </div>
+    <div class="chat-window shadow" id="chatWindow">
+        <div class="chat-header">
+            <h5 class="mb-0">Star Assistant</h5><button type="button" class="btn-close btn-close-white"
+                id="closeChat"></button>
+        </div>
+        <div class="chat-body">
+            <div class="bg-light p-2 rounded align-self-start mb-2" style="max-width: 80%;">Hello! Looking for a
+                bargain?</div>
+        </div>
+        <div class="chat-input">
+            <div class="input-group"><input type="text" class="form-control" placeholder="Type..."><button
+                    class="btn btn-success"><i class="fas fa-paper-plane"></i></button></div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
